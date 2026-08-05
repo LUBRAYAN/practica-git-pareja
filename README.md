@@ -1,2 +1,1 @@
-# practica-git-pareja
-Trabajo sesión 2 en pareja
+"# Practica Git - version de P1" 
